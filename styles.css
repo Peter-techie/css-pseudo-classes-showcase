@@ -1,0 +1,251 @@
+/* GLOBAL PAGE STYLES */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+.page-header {
+  background-color: #1a1a1a;
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+}
+.section-label {
+  text-align: center;
+  color: #555;
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding-top: 30px;
+  margin-bottom: 10px;
+  margin-top: 10px;
+  font-weight: bold;
+}
+.project-block {
+  padding-bottom: 30px;
+}
+footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  color: #555;
+}
+/* ===== SECTION 1: Certification Card ===== */
+#greeting-card-section {
+  font-family: Arial, sans-serif;
+  padding: 40px;
+  text-align: center;
+  background-color: brown;
+}
+#greeting-card-section .card {
+  background-color: white;
+   max-width: 400px;
+  padding: 40px;
+  margin: 0 auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px gray;
+  transition: transform 0.3s, background-color 0.3s ease;
+}
+#greeting-card-section .card:hover {
+  background-color: khaki;
+  transform: scale(1.1);
+}
+#greeting-card-section h1::before {
+  content: "🎓 ";
+}
+#greeting-card-section h1::after {
+  content: " 🎓";
+}
+#greeting-card-section .message {
+  font-size: 1.2em;
+  margin-bottom: 20px;
+}
+#greeting-card-section .card-links {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-around;
+}
+#greeting-card-section .card-links a {
+  text-decoration: none;
+  font-size: 1em;
+  padding: 10px 20px;
+  border-radius: 5px;
+  color: white;
+  background-color: midnightblue;
+  transition: background-color 0.3s ease;
+}
+#greeting-card-section .card-links a:hover {
+  background-color: orangered;
+}
+
+#greeting-card-section .card-links a:active {
+  background-color: midnightblue;
+}
+
+#greeting-card-section .card-links a:focus {
+  outline: 2px solid yellow;
+}
+#greeting-card-section section {
+  margin: 20px auto;
+  max-width: 600px;
+  background-color: whitesmoke;
+  padding: 20px;
+  border-radius: 10px;
+  display: none;
+}
+#cert-share:target,
+#cert-view:target {
+  display: block;
+}
+/* ===== SECTION 2: Event RSVP Form ===== */
+#event-form-section {
+  background-color: MidnightBlue;
+  color: whitesmoke;
+  padding: 40px 20px;
+}
+#event-form-section .event-container {
+  background-color: #ffffff1a;
+  width: 80%;
+  max-width: 600px;
+  border-radius: 10px;
+  margin: 20px auto;
+  padding: 10px 20px 30px;
+  box-shadow: 0 5px 15px black;
+}
+#event-form-section .event-title,
+#event-form-section .event-description {
+  text-align: center;
+}
+#event-form-section .event-description {
+  font-size: 1.2rem;
+}
+#event-form-section fieldset {
+  border: 1px solid gray;
+  border-radius: 5px;
+  margin: 20px 0;
+  padding: 20px;
+}
+#event-form-section legend {
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+#event-form-section label {
+  font-size: 1.2rem;
+  display: block;
+  margin: 10px 0;
+}
+#event-form-section label.contact-method {
+  display: inline;
+}
+#event-form-section input[type="text"],
+#event-form-section input[type="email"] {
+  background-color: #ffffff1a;
+  color: whitesmoke;
+  width: 95%;
+  border: 1px solid gray;
+  border-radius: 5px;
+  padding: 10px;
+}
+#event-form-section .contact-method-radio-btn {
+  appearance: none;
+   width: 20px;
+  height: 20px;
+  border-radius: 50%;
+   border: 2px solid gray;
+   vertical-align: bottom;
+}
+#event-form-section .contact-method-radio-btn::before {
+  display: block;
+  content: " ";
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  transform: translate(3px, 3px) scale(0);
+  transition: all 0.3s ease-in;
+}
+#event-form-section .contact-method-radio-btn:checked::before {
+  transform: translate(3px, 3px) scale(1);
+  background-color: lightgreen;
+}
+#event-form-section .event-submit-btn {
+  cursor: pointer;
+  background-color: royalblue;
+  color: whitesmoke;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 20px;
+  font-size: 1.1rem;
+  display: block;
+  margin: 20px auto 0;
+}
+/* ===== SECTION 3: Job Application Form ===== */
+#job-form-section {
+  padding: 40px 20px;
+  background-color: #f4f4f4;
+}
+#job-form-section .job-container {
+  max-width: 500px;
+  margin: 0 auto;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+#job-form-section form {
+  display: flex;
+  flex-direction: column;
+}
+#job-form-section label {
+  margin-top: 12px;
+  font-weight: bold;
+}
+#job-form-section input,
+#job-form-section select,
+#job-form-section textarea {
+  padding: 10px;
+  margin-top: 5px;
+  border: 2px solid gray;
+  border-radius: 5px;
+}
+#job-form-section input:focus,
+#job-form-section select:focus,
+#job-form-section textarea:focus {
+  border-color: blue;
+  outline: none;
+}
+#job-form-section input:invalid,
+#job-form-section select:invalid {
+  border-color: red;
+}
+
+#job-form-section input:valid,
+#job-form-section select:valid {
+  border-color: green;
+}
+#job-form-section input:first-of-type {
+  border-color: orange;
+}
+#job-form-section input[type="radio"] {
+  width: auto;
+  display: inline;
+  margin-right: 5px;
+}
+#job-form-section button {
+  margin-top: 20px;
+  cursor: pointer;
+  background-color: midnightblue;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 12px;
+  font-size: 1rem;
+}
+#job-form-section button:hover {
+  background-color: blue;
+}
+.first-label {
+  font-size: 1.5rem;
+  text-align: center;
+  text-transform: uppercase;
+   letter-spacing: 1px;
+}

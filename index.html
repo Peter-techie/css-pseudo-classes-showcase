@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Peter's Interactive CSS Showcase</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="page-header">
+    <h1>Interactive CSS Showcase</h1>
+    <p>Three mini-projects, one page — built while mastering CSS Pseudo-Classes & Pseudo-Elements</p>
+  </header>
+
+  <!-- SECTION 1: Certification Achievement Card -->
+  <div class="project-block" id="greeting-card-section">
+    <h2 class="first-label">1. Certification Achievement Card</h2>
+    <div class="card" id="greeting-card">
+      <h1>Certification Unlocked!</h1>
+      <p class="message">
+        You've completed the Responsive Web Design path. HTML and CSS — conquered. Nigeria to the world!
+      </p>
+      <div class="card-links">
+        <a href="#cert-share" class="send-link">Share Achievement</a>
+        <a href="#cert-view" class="share-link">View Certificate</a>
+      </div>
+    </div>
+    <section id="cert-share">
+      <h2>Sharing your achievement...</h2>
+      <p>Your milestone was shared on social media!</p>
+    </section>
+    <section id="cert-view">
+      <h2>Viewing certificate...</h2>
+      <p>Certificate opened successfully!</p>
+    </section>
+  </div>
+
+  <!-- SECTION 2: Naija Tech Meetup RSVP -->
+  <div class="project-block" id="event-form-section">
+    <h2 class="first-label">2. Naija Tech Meetup RSVP</h2>
+    <main class="event-container">
+      <h1 class="event-title">Naija Tech Meetup</h1>
+      <p class="event-description">RSVP below to reserve your spot at the meetup.</p>
+
+      <form>
+        <fieldset>
+          <legend>Your Information</legend>
+          <label for="event-name">Full Name: </label>
+          <input type="text" id="event-name" name="event-name" required placeholder="E.g., Peter Emmanuel" />
+
+          <label for="event-email">Email: </label>
+          <input type="email" id="event-email" name="event-email" required placeholder="E.g., peter@example.com" />
+        </fieldset>
+
+        <fieldset>
+          <legend>Preferred Contact Method</legend>
+          <label class="contact-method" for="event-email-contact">Email: </label>
+          <input id="event-email-contact" class="contact-method-radio-btn" type="radio" name="event-contact-method" value="email" checked />
+
+          <label class="contact-method" for="event-phone-contact">Phone: </label>
+          <input id="event-phone-contact" class="contact-method-radio-btn" type="radio" name="event-contact-method" value="phone" />
+
+          <label class="contact-method" for="event-whatsapp-contact">WhatsApp: </label>
+          <input id="event-whatsapp-contact" class="contact-method-radio-btn" type="radio" name="event-contact-method" value="whatsapp" />
+        </fieldset>
+
+        <fieldset>
+          <legend>Sessions You're Interested In</legend>
+          <label><input type="checkbox" name="session" value="html-css" /> Beginner HTML/CSS</label>
+          <label><input type="checkbox" name="session" value="javascript" /> JavaScript Basics</label>
+          <label><input type="checkbox" name="session" value="career" /> Career in Tech</label>
+        </fieldset>
+
+        <button type="submit" class="event-submit-btn">Reserve My Spot</button>
+      </form>
+    </main>
+  </div>
+
+  <!-- SECTION 3: Apply to Dark Horse Digital -->
+  <div class="project-block" id="job-form-section">
+    <h2 class="first-label">3. Apply to Dark Horse Digital</h2>
+    <div class="job-container">
+      <form>
+        <label for="job-name">Full Name: </label>
+        <input type="text" id="job-name" required/>
+
+        <label for="job-email">Email Address: </label>
+        <input type="email" id="job-email" required/>
+
+        <label for="job-position">Position: </label>
+        <select id="job-position" required>
+          <option value="">Select a position</option>
+          <option value="frontend">Frontend Developer</option>
+          <option value="designer">UI Designer</option>
+          <option value="writer">Content Writer</option>
+        </select>
+
+        <span>
+          <input type="radio" id="job-full-time" name="job-employment-type" value="full-time" />
+          <label for="job-full-time">Full-Time</label>
+        </span>
+        <span>
+          <input type="radio" id="job-part-time" name="job-employment-type" value="part-time" />
+          <label for="job-part-time">Part-Time</label>
+        </span>
+        <span>
+          <input type="radio" id="job-internship" name="job-employment-type" value="internship" />
+          <label for="job-internship">Internship</label>
+        </span>
+
+        <textarea id="job-message" placeholder="Cover note (optional)"></textarea>
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Peter Emmanuel</p>
+  </footer>
+
+</body>
+</html>
